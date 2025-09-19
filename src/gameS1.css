@@ -1,0 +1,20 @@
+.play-button{
+    position: absolute;
+    justify-self: center;
+    background-color: rgba(10, 61, 139, 0.217);
+    left: 40vw;
+    top: 30vh;
+    border: none;
+    color:aqua;
+    cursor: pointer;
+    width: 20vw;
+    height: 20vw;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    font-size: 2em;
+}
+
+.unvisible{
+    display: none;
+}
